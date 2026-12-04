@@ -1,0 +1,244 @@
+event_id,timestamp,event_type,sender,recipient,subject,url,verdict
+EML-00001,2026-10-13 04:59:44,inbound_quarantined,billing@micros0ft-support.example,dreyes@lonestarfreight.example,Your mailbox storage is full,https://micros0ft-support.example/login,Quarantined - phishing
+EML-00002,2026-10-13 06:32:42,inbound_delivered,safety@fleetsafetyco.example,bhale@lonestarfreight.example,Driver training reminder #8511,,Delivered
+EML-00003,2026-10-13 07:22:52,inbound_delivered,claims@redriverins.example,mwebb@lonestarfreight.example,Claim update #1266,https://redriverins.example/doc/70238,Delivered
+EML-00004,2026-10-13 07:30:06,inbound_delivered,safety@fleetsafetyco.example,pmorales@lonestarfreight.example,Driver training reminder #3877,,Delivered
+EML-00005,2026-10-13 07:34:52,url_click,claims@redriverins.example,mwebb@lonestarfreight.example,Claim update,https://redriverins.example/doc/70238,Allowed
+EML-00006,2026-10-13 07:39:10,inbound_delivered,claims@redriverins.example,ssimmons@lonestarfreight.example,Claim update #4470,https://redriverins.example/doc/66314,Delivered
+EML-00007,2026-10-13 08:00:01,inbound_delivered,noreply@fuelnetwork.example,jdavis@lonestarfreight.example,Weekly fuel card summary #3711,,Delivered
+EML-00008,2026-10-13 08:01:10,url_click,claims@redriverins.example,ssimmons@lonestarfreight.example,Claim update,https://redriverins.example/doc/66314,Allowed
+EML-00009,2026-10-13 08:02:01,inbound_delivered,noreply@fuelnetwork.example,cwhite@lonestarfreight.example,Weekly fuel card summary #5668,,Delivered
+EML-00010,2026-10-13 08:09:36,inbound_delivered,orders@texanplastics.example,kpatel@lonestarfreight.example,Pickup request #2276,https://texanplastics.example/doc/72496,Delivered
+EML-00011,2026-10-13 08:22:43,inbound_delivered,loads@prairiebrokerage.example,kbaker@lonestarfreight.example,Load tender #5902,,Delivered
+EML-00012,2026-10-13 08:25:36,url_click,orders@texanplastics.example,kpatel@lonestarfreight.example,Pickup request,https://texanplastics.example/doc/72496,Allowed
+EML-00013,2026-10-13 08:54:05,inbound_delivered,service@bigrigparts.example,pmorales@lonestarfreight.example,Invoice #2529,https://bigrigparts.example/doc/45916,Delivered
+EML-00014,2026-10-13 08:54:22,inbound_delivered,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request #2463,https://texanplastics.example/doc/60209,Delivered
+EML-00015,2026-10-13 09:02:55,inbound_delivered,loads@prairiebrokerage.example,kpatel@lonestarfreight.example,Load tender #7291,,Delivered
+EML-00016,2026-10-13 09:19:42,inbound_delivered,service@bigrigparts.example,kbaker@lonestarfreight.example,Invoice #2083,,Delivered
+EML-00017,2026-10-13 10:41:17,inbound_delivered,FreightCore Support <support@freightcore-tms-login.example>,dreyes@lonestarfreight.example,Action required: your Settlements password expires today,https://freightcore-tms-login.example/settlements/login,Delivered
+EML-00018,2026-10-13 10:41:18,inbound_delivered,FreightCore Support <support@freightcore-tms-login.example>,mwebb@lonestarfreight.example,Action required: your Settlements password expires today,https://freightcore-tms-login.example/settlements/login,Delivered
+EML-00019,2026-10-13 10:41:19,inbound_delivered,FreightCore Support <support@freightcore-tms-login.example>,kpatel@lonestarfreight.example,Action required: your Settlements password expires today,https://freightcore-tms-login.example/settlements/login,Delivered
+EML-00020,2026-10-13 10:46:52,url_click,FreightCore Support <support@freightcore-tms-login.example>,dreyes@lonestarfreight.example,Action required: your Settlements password expires today,https://freightcore-tms-login.example/settlements/login,Allowed
+EML-00021,2026-10-13 11:00:23,inbound_delivered,claims@redriverins.example,ssimmons@lonestarfreight.example,Claim update #5402,,Delivered
+EML-00022,2026-10-13 11:02:30,user_reported_phish,FreightCore Support <support@freightcore-tms-login.example>,mwebb@lonestarfreight.example,Action required: your Settlements password expires today,https://freightcore-tms-login.example/settlements/login,Reported by user
+EML-00023,2026-10-13 11:59:28,inbound_delivered,dispatch@gulfcoastlogistics.example,amiller@lonestarfreight.example,Rate confirmation #9348,,Delivered
+EML-00024,2026-10-13 12:38:55,inbound_delivered,noreply@fuelnetwork.example,sfoster@lonestarfreight.example,Weekly fuel card summary #8951,,Delivered
+EML-00025,2026-10-13 12:53:35,inbound_delivered,support@freightcore.example,amiller@lonestarfreight.example,FreightCore release notes #3480,,Delivered
+EML-00026,2026-10-13 13:04:24,inbound_delivered,dispatch@gulfcoastlogistics.example,kbaker@lonestarfreight.example,Rate confirmation #7895,https://gulfcoastlogistics.example/doc/84498,Delivered
+EML-00027,2026-10-13 13:13:07,inbound_delivered,noreply@fuelnetwork.example,gcole@lonestarfreight.example,Weekly fuel card summary #6362,,Delivered
+EML-00028,2026-10-13 13:19:47,inbound_delivered,orders@texanplastics.example,gcole@lonestarfreight.example,Pickup request #7600,https://texanplastics.example/doc/22202,Delivered
+EML-00029,2026-10-13 13:28:02,inbound_delivered,ap@hcmfoods.example,sfoster@lonestarfreight.example,Remittance advice #3340,,Delivered
+EML-00030,2026-10-13 13:31:29,inbound_delivered,support@freightcore.example,kpatel@lonestarfreight.example,FreightCore release notes #2163,https://freightcore.example/doc/93634,Delivered
+EML-00031,2026-10-13 13:37:53,inbound_delivered,service@bigrigparts.example,pmorales@lonestarfreight.example,Invoice #4921,,Delivered
+EML-00032,2026-10-13 13:42:54,inbound_delivered,dispatch@gulfcoastlogistics.example,pmorales@lonestarfreight.example,Rate confirmation #4836,,Delivered
+EML-00033,2026-10-13 13:44:41,inbound_delivered,dispatch@gulfcoastlogistics.example,lnguyen@lonestarfreight.example,Rate confirmation #7806,https://gulfcoastlogistics.example/doc/75673,Delivered
+EML-00034,2026-10-13 13:49:24,url_click,dispatch@gulfcoastlogistics.example,kbaker@lonestarfreight.example,Rate confirmation,https://gulfcoastlogistics.example/doc/84498,Allowed
+EML-00035,2026-10-13 14:11:41,url_click,dispatch@gulfcoastlogistics.example,lnguyen@lonestarfreight.example,Rate confirmation,https://gulfcoastlogistics.example/doc/75673,Allowed
+EML-00036,2026-10-13 14:19:00,inbound_delivered,claims@redriverins.example,kbaker@lonestarfreight.example,Claim update #5059,,Delivered
+EML-00037,2026-10-13 14:27:51,inbound_delivered,noreply@fuelnetwork.example,cwhite@lonestarfreight.example,Weekly fuel card summary #8118,https://fuelnetwork.example/doc/21300,Delivered
+EML-00038,2026-10-13 14:36:07,inbound_delivered,scheduling@coldchaindc.example,dreyes@lonestarfreight.example,Appointment confirmation #2975,https://coldchaindc.example/doc/55032,Delivered
+EML-00039,2026-10-13 14:48:38,inbound_delivered,support@freightcore.example,dreyes@lonestarfreight.example,FreightCore release notes #8009,,Delivered
+EML-00040,2026-10-13 15:04:28,inbound_delivered,ap@hcmfoods.example,bhale@lonestarfreight.example,Remittance advice #1225,https://hcmfoods.example/doc/18851,Delivered
+EML-00041,2026-10-13 15:08:28,url_click,ap@hcmfoods.example,bhale@lonestarfreight.example,Remittance advice,https://hcmfoods.example/doc/18851,Allowed
+EML-00042,2026-10-13 15:08:51,url_click,noreply@fuelnetwork.example,cwhite@lonestarfreight.example,Weekly fuel card summary,https://fuelnetwork.example/doc/21300,Allowed
+EML-00043,2026-10-13 16:09:27,inbound_delivered,loads@prairiebrokerage.example,dreyes@lonestarfreight.example,Load tender #3688,,Delivered
+EML-00044,2026-10-13 16:16:04,inbound_delivered,loads@prairiebrokerage.example,sfoster@lonestarfreight.example,Load tender #2294,https://prairiebrokerage.example/doc/50620,Delivered
+EML-00045,2026-10-13 17:42:55,inbound_delivered,orders@texanplastics.example,gcole@lonestarfreight.example,Pickup request #2420,,Delivered
+EML-00046,2026-10-13 18:04:25,inbound_quarantined,dhl-notice@parcel-track.example,jdavis@lonestarfreight.example,Delivery attempt failed,https://parcel-track.example/login,Quarantined - phishing
+EML-00047,2026-10-14 00:56:56,inbound_quarantined,dhl-notice@parcel-track.example,kbaker@lonestarfreight.example,Delivery attempt failed,https://parcel-track.example/login,Quarantined - phishing
+EML-00048,2026-10-14 01:04:00,inbound_quarantined,dhl-notice@parcel-track.example,rjackson@lonestarfreight.example,Delivery attempt failed,https://parcel-track.example/login,Quarantined - phishing
+EML-00049,2026-10-14 02:28:09,outbound_sent,noreply@freightcore.example,ray.castillo.pay@securemail.example,FreightCore: your direct deposit information was updated,,Sent
+EML-00050,2026-10-14 06:43:03,inbound_delivered,loads@prairiebrokerage.example,mwebb@lonestarfreight.example,Load tender #4641,,Delivered
+EML-00051,2026-10-14 07:02:03,inbound_delivered,loads@prairiebrokerage.example,kbaker@lonestarfreight.example,Load tender #5456,,Delivered
+EML-00052,2026-10-14 07:03:56,inbound_delivered,ap@hcmfoods.example,ssimmons@lonestarfreight.example,Remittance advice #5093,,Delivered
+EML-00053,2026-10-14 07:08:37,inbound_delivered,ap@hcmfoods.example,mlopez@lonestarfreight.example,Remittance advice #7819,https://hcmfoods.example/doc/42540,Delivered
+EML-00054,2026-10-14 07:18:06,inbound_delivered,dispatch@gulfcoastlogistics.example,dreyes@lonestarfreight.example,Rate confirmation #6963,https://gulfcoastlogistics.example/doc/71835,Delivered
+EML-00055,2026-10-14 07:27:31,inbound_delivered,scheduling@coldchaindc.example,tgarza@lonestarfreight.example,Appointment confirmation #1752,https://coldchaindc.example/doc/77603,Delivered
+EML-00056,2026-10-14 07:29:06,url_click,dispatch@gulfcoastlogistics.example,dreyes@lonestarfreight.example,Rate confirmation,https://gulfcoastlogistics.example/doc/71835,Allowed
+EML-00057,2026-10-14 07:39:45,inbound_delivered,scheduling@coldchaindc.example,rjackson@lonestarfreight.example,Appointment confirmation #2262,,Delivered
+EML-00058,2026-10-14 07:40:25,inbound_delivered,dispatch@gulfcoastlogistics.example,amiller@lonestarfreight.example,Rate confirmation #8265,,Delivered
+EML-00059,2026-10-14 08:04:21,inbound_delivered,claims@redriverins.example,gcole@lonestarfreight.example,Claim update #5777,https://redriverins.example/doc/36302,Delivered
+EML-00060,2026-10-14 08:10:27,inbound_delivered,ap@hcmfoods.example,kbaker@lonestarfreight.example,Remittance advice #1829,https://hcmfoods.example/doc/70423,Delivered
+EML-00061,2026-10-14 08:11:36,inbound_delivered,noreply@fuelnetwork.example,mwebb@lonestarfreight.example,Weekly fuel card summary #9515,,Delivered
+EML-00062,2026-10-14 08:14:23,inbound_delivered,safety@fleetsafetyco.example,lnguyen@lonestarfreight.example,Driver training reminder #2226,https://fleetsafetyco.example/doc/61688,Delivered
+EML-00063,2026-10-14 08:23:32,inbound_delivered,noreply@fuelnetwork.example,amiller@lonestarfreight.example,Weekly fuel card summary #4902,,Delivered
+EML-00064,2026-10-14 08:25:24,inbound_delivered,ap@hcmfoods.example,tgarza@lonestarfreight.example,Remittance advice #6145,,Delivered
+EML-00065,2026-10-14 08:41:52,inbound_delivered,orders@texanplastics.example,jdavis@lonestarfreight.example,Pickup request #4401,,Delivered
+EML-00066,2026-10-14 08:48:27,url_click,ap@hcmfoods.example,kbaker@lonestarfreight.example,Remittance advice,https://hcmfoods.example/doc/70423,Allowed
+EML-00067,2026-10-14 09:32:16,inbound_delivered,safety@fleetsafetyco.example,jdavis@lonestarfreight.example,Driver training reminder #2889,https://fleetsafetyco.example/doc/23487,Delivered
+EML-00068,2026-10-14 10:06:16,url_click,safety@fleetsafetyco.example,jdavis@lonestarfreight.example,Driver training reminder,https://fleetsafetyco.example/doc/23487,Allowed
+EML-00069,2026-10-14 10:06:24,inbound_delivered,ap@hcmfoods.example,ssimmons@lonestarfreight.example,Remittance advice #2376,,Delivered
+EML-00070,2026-10-14 10:11:24,inbound_delivered,loads@prairiebrokerage.example,sfoster@lonestarfreight.example,Load tender #2785,,Delivered
+EML-00071,2026-10-14 11:13:10,inbound_delivered,scheduling@coldchaindc.example,tgarza@lonestarfreight.example,Appointment confirmation #5403,,Delivered
+EML-00072,2026-10-14 11:26:17,inbound_delivered,claims@redriverins.example,bhale@lonestarfreight.example,Claim update #2956,,Delivered
+EML-00073,2026-10-14 11:30:21,inbound_delivered,ap@hcmfoods.example,rjackson@lonestarfreight.example,Remittance advice #3435,,Delivered
+EML-00074,2026-10-14 12:06:45,inbound_delivered,support@freightcore.example,gcole@lonestarfreight.example,FreightCore release notes #2481,https://freightcore.example/doc/25717,Delivered
+EML-00075,2026-10-14 12:26:21,inbound_delivered,orders@texanplastics.example,kbaker@lonestarfreight.example,Pickup request #4827,,Delivered
+EML-00076,2026-10-14 12:31:33,inbound_quarantined,winner@gift-rewards.example,lnguyen@lonestarfreight.example,You have a reward waiting,https://gift-rewards.example/login,Quarantined - phishing
+EML-00077,2026-10-14 12:35:55,inbound_delivered,dispatch@gulfcoastlogistics.example,dreyes@lonestarfreight.example,Rate confirmation #7164,,Delivered
+EML-00078,2026-10-14 12:51:45,url_click,support@freightcore.example,gcole@lonestarfreight.example,FreightCore release notes,https://freightcore.example/doc/25717,Allowed
+EML-00079,2026-10-14 13:04:29,inbound_quarantined,winner@gift-rewards.example,jortiz@lonestarfreight.example,You have a reward waiting,https://gift-rewards.example/login,Quarantined - phishing
+EML-00080,2026-10-14 13:16:51,inbound_delivered,orders@texanplastics.example,gcole@lonestarfreight.example,Pickup request #2391,,Delivered
+EML-00081,2026-10-14 13:41:26,inbound_delivered,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request #7990,https://texanplastics.example/doc/99550,Delivered
+EML-00082,2026-10-14 13:42:48,inbound_delivered,claims@redriverins.example,lnguyen@lonestarfreight.example,Claim update #5262,https://redriverins.example/doc/49169,Delivered
+EML-00083,2026-10-14 13:56:26,url_click,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request,https://texanplastics.example/doc/99550,Allowed
+EML-00084,2026-10-14 14:08:25,inbound_quarantined,hr@payrolI-update.example,rjackson@lonestarfreight.example,Update your direct deposit,https://payrolI-update.example/login,Quarantined - phishing
+EML-00085,2026-10-14 14:25:07,inbound_delivered,dispatch@gulfcoastlogistics.example,sfoster@lonestarfreight.example,Rate confirmation #6161,https://gulfcoastlogistics.example/doc/44208,Delivered
+EML-00086,2026-10-14 14:47:11,inbound_delivered,support@freightcore.example,lnguyen@lonestarfreight.example,FreightCore release notes #9185,,Delivered
+EML-00087,2026-10-14 14:54:40,inbound_delivered,loads@prairiebrokerage.example,kpatel@lonestarfreight.example,Load tender #3290,,Delivered
+EML-00088,2026-10-14 14:58:00,inbound_delivered,loads@prairiebrokerage.example,pmorales@lonestarfreight.example,Load tender #6090,,Delivered
+EML-00089,2026-10-14 15:27:25,inbound_delivered,orders@texanplastics.example,mwebb@lonestarfreight.example,Pickup request #3332,,Delivered
+EML-00090,2026-10-14 16:26:59,inbound_delivered,service@bigrigparts.example,cwhite@lonestarfreight.example,Invoice #1391,https://bigrigparts.example/doc/63744,Delivered
+EML-00091,2026-10-14 16:31:29,inbound_delivered,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request #7275,https://texanplastics.example/doc/46670,Delivered
+EML-00092,2026-10-14 16:45:29,url_click,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request,https://texanplastics.example/doc/46670,Allowed
+EML-00093,2026-10-14 16:50:59,url_click,service@bigrigparts.example,cwhite@lonestarfreight.example,Invoice,https://bigrigparts.example/doc/63744,Allowed
+EML-00094,2026-10-14 17:10:11,inbound_delivered,safety@fleetsafetyco.example,rjackson@lonestarfreight.example,Driver training reminder #2228,,Delivered
+EML-00095,2026-10-14 17:28:58,inbound_delivered,noreply@fuelnetwork.example,mwebb@lonestarfreight.example,Weekly fuel card summary #3430,https://fuelnetwork.example/doc/52964,Delivered
+EML-00096,2026-10-14 17:40:46,inbound_delivered,dispatch@gulfcoastlogistics.example,cwhite@lonestarfreight.example,Rate confirmation #9173,,Delivered
+EML-00097,2026-10-14 17:45:58,url_click,noreply@fuelnetwork.example,mwebb@lonestarfreight.example,Weekly fuel card summary,https://fuelnetwork.example/doc/52964,Allowed
+EML-00098,2026-10-14 17:50:10,inbound_delivered,noreply@fuelnetwork.example,cwhite@lonestarfreight.example,Weekly fuel card summary #9083,,Delivered
+EML-00099,2026-10-14 22:57:54,inbound_quarantined,dhl-notice@parcel-track.example,dreyes@lonestarfreight.example,Delivery attempt failed,https://parcel-track.example/login,Quarantined - phishing
+EML-00100,2026-10-15 04:12:19,inbound_quarantined,winner@gift-rewards.example,pmorales@lonestarfreight.example,You have a reward waiting,https://gift-rewards.example/login,Quarantined - phishing
+EML-00101,2026-10-15 06:51:46,inbound_delivered,service@bigrigparts.example,lnguyen@lonestarfreight.example,Invoice #6435,,Delivered
+EML-00102,2026-10-15 06:51:55,inbound_delivered,noreply@fuelnetwork.example,kbaker@lonestarfreight.example,Weekly fuel card summary #2215,https://fuelnetwork.example/doc/23726,Delivered
+EML-00103,2026-10-15 07:05:22,inbound_delivered,safety@fleetsafetyco.example,tgarza@lonestarfreight.example,Driver training reminder #4619,,Delivered
+EML-00104,2026-10-15 07:17:55,url_click,noreply@fuelnetwork.example,kbaker@lonestarfreight.example,Weekly fuel card summary,https://fuelnetwork.example/doc/23726,Allowed
+EML-00105,2026-10-15 07:22:35,inbound_delivered,dispatch@gulfcoastlogistics.example,ssimmons@lonestarfreight.example,Rate confirmation #7875,,Delivered
+EML-00106,2026-10-15 07:28:29,inbound_delivered,ap@hcmfoods.example,kpatel@lonestarfreight.example,Remittance advice #4112,,Delivered
+EML-00107,2026-10-15 07:29:32,inbound_delivered,ap@hcmfoods.example,jdavis@lonestarfreight.example,Remittance advice #5825,https://hcmfoods.example/doc/21485,Delivered
+EML-00108,2026-10-15 07:31:04,inbound_delivered,scheduling@coldchaindc.example,cwhite@lonestarfreight.example,Appointment confirmation #7363,,Delivered
+EML-00109,2026-10-15 07:35:03,inbound_delivered,claims@redriverins.example,dreyes@lonestarfreight.example,Claim update #2817,https://redriverins.example/doc/28566,Delivered
+EML-00110,2026-10-15 07:49:13,inbound_delivered,claims@redriverins.example,jdavis@lonestarfreight.example,Claim update #7481,,Delivered
+EML-00111,2026-10-15 07:51:55,inbound_delivered,ap@hcmfoods.example,bhale@lonestarfreight.example,Remittance advice #8909,,Delivered
+EML-00112,2026-10-15 08:06:54,inbound_delivered,ap@hcmfoods.example,kbaker@lonestarfreight.example,Remittance advice #5345,,Delivered
+EML-00113,2026-10-15 08:14:45,inbound_delivered,service@bigrigparts.example,mwebb@lonestarfreight.example,Invoice #9043,,Delivered
+EML-00114,2026-10-15 08:19:22,inbound_delivered,ap@hcmfoods.example,cwhite@lonestarfreight.example,Remittance advice #5366,,Delivered
+EML-00115,2026-10-15 08:20:21,inbound_delivered,safety@fleetsafetyco.example,kbaker@lonestarfreight.example,Driver training reminder #3235,,Delivered
+EML-00116,2026-10-15 08:23:42,inbound_delivered,safety@fleetsafetyco.example,jortiz@lonestarfreight.example,Driver training reminder #4899,https://fleetsafetyco.example/doc/20198,Delivered
+EML-00117,2026-10-15 08:45:42,url_click,safety@fleetsafetyco.example,jortiz@lonestarfreight.example,Driver training reminder,https://fleetsafetyco.example/doc/20198,Allowed
+EML-00118,2026-10-15 08:49:05,inbound_delivered,noreply@fuelnetwork.example,tgarza@lonestarfreight.example,Weekly fuel card summary #7415,,Delivered
+EML-00119,2026-10-15 09:39:44,inbound_delivered,claims@redriverins.example,tgarza@lonestarfreight.example,Claim update #6878,https://redriverins.example/doc/51681,Delivered
+EML-00120,2026-10-15 10:10:03,inbound_delivered,safety@fleetsafetyco.example,sfoster@lonestarfreight.example,Driver training reminder #3907,,Delivered
+EML-00121,2026-10-15 11:02:33,inbound_delivered,service@bigrigparts.example,bhale@lonestarfreight.example,Invoice #2770,,Delivered
+EML-00122,2026-10-15 12:54:07,inbound_delivered,dispatch@gulfcoastlogistics.example,sfoster@lonestarfreight.example,Rate confirmation #4084,,Delivered
+EML-00123,2026-10-15 13:19:58,inbound_delivered,scheduling@coldchaindc.example,kpatel@lonestarfreight.example,Appointment confirmation #4695,,Delivered
+EML-00124,2026-10-15 14:02:13,inbound_delivered,ap@hcmfoods.example,jortiz@lonestarfreight.example,Remittance advice #6754,,Delivered
+EML-00125,2026-10-15 14:21:07,inbound_delivered,dispatch@gulfcoastlogistics.example,tgarza@lonestarfreight.example,Rate confirmation #8113,,Delivered
+EML-00126,2026-10-15 14:23:55,outbound_sent,noreply@freightcore.example,l.ortega@ortegatrucking.example,FreightCore: your direct deposit information was updated,,Sent
+EML-00127,2026-10-15 14:27:10,inbound_delivered,ap@hcmfoods.example,jortiz@lonestarfreight.example,Remittance advice #3854,,Delivered
+EML-00128,2026-10-15 14:42:55,inbound_delivered,ap@hcmfoods.example,bhale@lonestarfreight.example,Remittance advice #1547,,Delivered
+EML-00129,2026-10-15 15:14:38,inbound_delivered,safety@fleetsafetyco.example,amiller@lonestarfreight.example,Driver training reminder #3798,https://fleetsafetyco.example/doc/37125,Delivered
+EML-00130,2026-10-15 16:08:16,inbound_delivered,support@freightcore.example,jdavis@lonestarfreight.example,FreightCore release notes #4813,,Delivered
+EML-00131,2026-10-15 16:22:08,inbound_delivered,support@freightcore.example,pmorales@lonestarfreight.example,FreightCore release notes #2478,https://freightcore.example/doc/14975,Delivered
+EML-00132,2026-10-15 16:35:14,inbound_delivered,orders@texanplastics.example,rjackson@lonestarfreight.example,Pickup request #5872,,Delivered
+EML-00133,2026-10-15 17:02:08,url_click,support@freightcore.example,pmorales@lonestarfreight.example,FreightCore release notes,https://freightcore.example/doc/14975,Allowed
+EML-00134,2026-10-15 17:08:47,inbound_quarantined,winner@gift-rewards.example,jortiz@lonestarfreight.example,You have a reward waiting,https://gift-rewards.example/login,Quarantined - phishing
+EML-00135,2026-10-15 17:40:20,inbound_delivered,scheduling@coldchaindc.example,jdavis@lonestarfreight.example,Appointment confirmation #3872,https://coldchaindc.example/doc/87194,Delivered
+EML-00136,2026-10-15 18:28:20,url_click,scheduling@coldchaindc.example,jdavis@lonestarfreight.example,Appointment confirmation,https://coldchaindc.example/doc/87194,Allowed
+EML-00137,2026-10-16 03:33:13,inbound_quarantined,hr@payrolI-update.example,jortiz@lonestarfreight.example,Update your direct deposit,https://payrolI-update.example/login,Quarantined - phishing
+EML-00138,2026-10-16 06:11:20,inbound_quarantined,hr@payrolI-update.example,tgarza@lonestarfreight.example,Update your direct deposit,https://payrolI-update.example/login,Quarantined - phishing
+EML-00139,2026-10-16 07:08:34,inbound_delivered,orders@texanplastics.example,amiller@lonestarfreight.example,Pickup request #4643,,Delivered
+EML-00140,2026-10-16 07:41:40,inbound_delivered,ap@hcmfoods.example,pmorales@lonestarfreight.example,Remittance advice #7609,,Delivered
+EML-00141,2026-10-16 08:03:36,inbound_delivered,loads@prairiebrokerage.example,jdavis@lonestarfreight.example,Load tender #7782,,Delivered
+EML-00142,2026-10-16 08:09:32,inbound_delivered,noreply@fuelnetwork.example,ssimmons@lonestarfreight.example,Weekly fuel card summary #7052,https://fuelnetwork.example/doc/59996,Delivered
+EML-00143,2026-10-16 08:13:32,url_click,noreply@fuelnetwork.example,ssimmons@lonestarfreight.example,Weekly fuel card summary,https://fuelnetwork.example/doc/59996,Allowed
+EML-00144,2026-10-16 08:20:18,inbound_delivered,safety@fleetsafetyco.example,pmorales@lonestarfreight.example,Driver training reminder #6633,,Delivered
+EML-00145,2026-10-16 08:32:54,inbound_delivered,orders@texanplastics.example,mlopez@lonestarfreight.example,Pickup request #2641,https://texanplastics.example/doc/84264,Delivered
+EML-00146,2026-10-16 09:13:45,inbound_delivered,service@bigrigparts.example,lnguyen@lonestarfreight.example,Invoice #1930,,Delivered
+EML-00147,2026-10-16 09:25:02,inbound_quarantined,dhl-notice@parcel-track.example,tgarza@lonestarfreight.example,Delivery attempt failed,https://parcel-track.example/login,Quarantined - phishing
+EML-00148,2026-10-16 09:38:05,inbound_delivered,dispatch@gulfcoastlogistics.example,rjackson@lonestarfreight.example,Rate confirmation #7581,,Delivered
+EML-00149,2026-10-16 10:00:30,inbound_delivered,service@bigrigparts.example,sfoster@lonestarfreight.example,Invoice #8133,https://bigrigparts.example/doc/20271,Delivered
+EML-00150,2026-10-16 10:10:55,outbound_sent,noreply@freightcore.example,d.brooks.settle@securemail.example,FreightCore: your direct deposit information was updated,,Sent
+EML-00151,2026-10-16 10:24:05,inbound_delivered,safety@fleetsafetyco.example,cwhite@lonestarfreight.example,Driver training reminder #4387,,Delivered
+EML-00152,2026-10-16 10:28:20,inbound_delivered,noreply@fuelnetwork.example,gcole@lonestarfreight.example,Weekly fuel card summary #9530,,Delivered
+EML-00153,2026-10-16 10:38:30,inbound_delivered,safety@fleetsafetyco.example,mwebb@lonestarfreight.example,Driver training reminder #9561,,Delivered
+EML-00154,2026-10-16 10:38:59,inbound_delivered,loads@prairiebrokerage.example,sfoster@lonestarfreight.example,Load tender #8259,,Delivered
+EML-00155,2026-10-16 10:42:30,url_click,service@bigrigparts.example,sfoster@lonestarfreight.example,Invoice,https://bigrigparts.example/doc/20271,Allowed
+EML-00156,2026-10-16 10:54:15,inbound_delivered,dispatch@gulfcoastlogistics.example,jdavis@lonestarfreight.example,Rate confirmation #8308,,Delivered
+EML-00157,2026-10-16 11:18:30,inbound_delivered,orders@texanplastics.example,ssimmons@lonestarfreight.example,Pickup request #8750,,Delivered
+EML-00158,2026-10-16 11:23:21,inbound_delivered,support@freightcore.example,jdavis@lonestarfreight.example,FreightCore release notes #6094,https://freightcore.example/doc/49722,Delivered
+EML-00159,2026-10-16 11:24:16,inbound_delivered,claims@redriverins.example,mlopez@lonestarfreight.example,Claim update #2462,,Delivered
+EML-00160,2026-10-16 11:32:25,inbound_delivered,claims@redriverins.example,rjackson@lonestarfreight.example,Claim update #5895,,Delivered
+EML-00161,2026-10-16 11:41:22,inbound_delivered,loads@prairiebrokerage.example,dreyes@lonestarfreight.example,Load tender #3669,,Delivered
+EML-00162,2026-10-16 11:52:52,inbound_delivered,support@freightcore.example,rjackson@lonestarfreight.example,FreightCore release notes #7628,,Delivered
+EML-00163,2026-10-16 11:56:21,url_click,support@freightcore.example,jdavis@lonestarfreight.example,FreightCore release notes,https://freightcore.example/doc/49722,Allowed
+EML-00164,2026-10-16 11:56:25,inbound_delivered,support@freightcore.example,bhale@lonestarfreight.example,FreightCore release notes #1568,,Delivered
+EML-00165,2026-10-16 12:56:07,inbound_quarantined,dhl-notice@parcel-track.example,cwhite@lonestarfreight.example,Delivery attempt failed,https://parcel-track.example/login,Quarantined - phishing
+EML-00166,2026-10-16 13:03:08,inbound_quarantined,winner@gift-rewards.example,lnguyen@lonestarfreight.example,You have a reward waiting,https://gift-rewards.example/login,Quarantined - phishing
+EML-00167,2026-10-16 13:03:37,inbound_delivered,dispatch@gulfcoastlogistics.example,amiller@lonestarfreight.example,Rate confirmation #9275,https://gulfcoastlogistics.example/doc/70846,Delivered
+EML-00168,2026-10-16 13:12:37,url_click,dispatch@gulfcoastlogistics.example,amiller@lonestarfreight.example,Rate confirmation,https://gulfcoastlogistics.example/doc/70846,Allowed
+EML-00169,2026-10-16 13:33:54,inbound_delivered,loads@prairiebrokerage.example,ssimmons@lonestarfreight.example,Load tender #5525,,Delivered
+EML-00170,2026-10-16 13:42:18,inbound_delivered,dispatch@gulfcoastlogistics.example,kbaker@lonestarfreight.example,Rate confirmation #1807,,Delivered
+EML-00171,2026-10-16 13:43:47,inbound_delivered,safety@fleetsafetyco.example,kpatel@lonestarfreight.example,Driver training reminder #7131,https://fleetsafetyco.example/doc/96816,Delivered
+EML-00172,2026-10-16 13:51:22,inbound_delivered,safety@fleetsafetyco.example,kbaker@lonestarfreight.example,Driver training reminder #1417,,Delivered
+EML-00173,2026-10-16 13:57:17,inbound_delivered,noreply@fuelnetwork.example,lnguyen@lonestarfreight.example,Weekly fuel card summary #1145,https://fuelnetwork.example/doc/99417,Delivered
+EML-00174,2026-10-16 14:07:17,url_click,noreply@fuelnetwork.example,lnguyen@lonestarfreight.example,Weekly fuel card summary,https://fuelnetwork.example/doc/99417,Allowed
+EML-00175,2026-10-16 14:12:54,inbound_delivered,noreply@fuelnetwork.example,ssimmons@lonestarfreight.example,Weekly fuel card summary #8520,,Delivered
+EML-00176,2026-10-16 14:30:18,inbound_delivered,noreply@fuelnetwork.example,gcole@lonestarfreight.example,Weekly fuel card summary #2009,https://fuelnetwork.example/doc/45200,Delivered
+EML-00177,2026-10-16 14:32:28,inbound_delivered,service@bigrigparts.example,amiller@lonestarfreight.example,Invoice #7671,,Delivered
+EML-00178,2026-10-16 14:40:28,inbound_delivered,loads@prairiebrokerage.example,tgarza@lonestarfreight.example,Load tender #3738,,Delivered
+EML-00179,2026-10-16 14:50:25,inbound_delivered,scheduling@coldchaindc.example,dreyes@lonestarfreight.example,Appointment confirmation #9561,,Delivered
+EML-00180,2026-10-16 15:08:22,inbound_delivered,ap@hcmfoods.example,jdavis@lonestarfreight.example,Remittance advice #5237,,Delivered
+EML-00181,2026-10-16 15:16:18,url_click,noreply@fuelnetwork.example,gcole@lonestarfreight.example,Weekly fuel card summary,https://fuelnetwork.example/doc/45200,Allowed
+EML-00182,2026-10-16 15:54:09,inbound_delivered,support@freightcore.example,jdavis@lonestarfreight.example,FreightCore release notes #9442,,Delivered
+EML-00183,2026-10-16 16:02:39,inbound_delivered,ap@hcmfoods.example,dreyes@lonestarfreight.example,Remittance advice #1944,https://hcmfoods.example/doc/36309,Delivered
+EML-00184,2026-10-16 16:14:55,inbound_delivered,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request #4860,,Delivered
+EML-00185,2026-10-16 16:33:39,url_click,ap@hcmfoods.example,dreyes@lonestarfreight.example,Remittance advice,https://hcmfoods.example/doc/36309,Allowed
+EML-00186,2026-10-16 16:53:55,inbound_delivered,scheduling@coldchaindc.example,lnguyen@lonestarfreight.example,Appointment confirmation #3415,,Delivered
+EML-00187,2026-10-16 17:19:57,inbound_delivered,ap@hcmfoods.example,rjackson@lonestarfreight.example,Remittance advice #2097,,Delivered
+EML-00188,2026-10-16 17:26:36,inbound_delivered,ap@hcmfoods.example,dreyes@lonestarfreight.example,Remittance advice #6004,https://hcmfoods.example/doc/89736,Delivered
+EML-00189,2026-10-16 17:35:14,inbound_delivered,safety@fleetsafetyco.example,pmorales@lonestarfreight.example,Driver training reminder #8892,https://fleetsafetyco.example/doc/24169,Delivered
+EML-00190,2026-10-16 17:54:14,url_click,safety@fleetsafetyco.example,pmorales@lonestarfreight.example,Driver training reminder,https://fleetsafetyco.example/doc/24169,Allowed
+EML-00191,2026-10-16 23:49:38,inbound_quarantined,hr@payrolI-update.example,bhale@lonestarfreight.example,Update your direct deposit,https://payrolI-update.example/login,Quarantined - phishing
+EML-00192,2026-10-17 07:58:37,inbound_delivered,support@freightcore.example,bhale@lonestarfreight.example,FreightCore release notes #4187,,Delivered
+EML-00193,2026-10-17 09:10:52,inbound_delivered,scheduling@coldchaindc.example,ssimmons@lonestarfreight.example,Appointment confirmation #7768,,Delivered
+EML-00194,2026-10-17 09:44:41,inbound_delivered,dispatch@gulfcoastlogistics.example,sfoster@lonestarfreight.example,Rate confirmation #6614,,Delivered
+EML-00195,2026-10-17 13:01:53,inbound_delivered,orders@texanplastics.example,jdavis@lonestarfreight.example,Pickup request #8598,https://texanplastics.example/doc/48541,Delivered
+EML-00196,2026-10-17 15:19:47,inbound_delivered,orders@texanplastics.example,sfoster@lonestarfreight.example,Pickup request #3954,,Delivered
+EML-00197,2026-10-17 15:52:34,inbound_delivered,loads@prairiebrokerage.example,kbaker@lonestarfreight.example,Load tender #3897,,Delivered
+EML-00198,2026-10-17 23:06:05,inbound_quarantined,hr@payrolI-update.example,mwebb@lonestarfreight.example,Update your direct deposit,https://payrolI-update.example/login,Quarantined - phishing
+EML-00199,2026-10-18 07:05:05,inbound_delivered,orders@texanplastics.example,mwebb@lonestarfreight.example,Pickup request #7112,,Delivered
+EML-00200,2026-10-18 09:53:03,inbound_delivered,safety@fleetsafetyco.example,jortiz@lonestarfreight.example,Driver training reminder #2442,,Delivered
+EML-00201,2026-10-18 11:43:53,inbound_quarantined,billing@micros0ft-support.example,lnguyen@lonestarfreight.example,Your mailbox storage is full,https://micros0ft-support.example/login,Quarantined - phishing
+EML-00202,2026-10-18 11:58:45,inbound_delivered,support@freightcore.example,amiller@lonestarfreight.example,FreightCore release notes #3762,,Delivered
+EML-00203,2026-10-18 14:53:43,inbound_delivered,ap@hcmfoods.example,mlopez@lonestarfreight.example,Remittance advice #8821,,Delivered
+EML-00204,2026-10-19 06:34:30,inbound_delivered,dispatch@gulfcoastlogistics.example,cwhite@lonestarfreight.example,Rate confirmation #6113,https://gulfcoastlogistics.example/doc/55134,Delivered
+EML-00205,2026-10-19 06:40:33,inbound_delivered,dispatch@gulfcoastlogistics.example,sfoster@lonestarfreight.example,Rate confirmation #3793,,Delivered
+EML-00206,2026-10-19 06:43:30,inbound_delivered,claims@redriverins.example,lnguyen@lonestarfreight.example,Claim update #4669,,Delivered
+EML-00207,2026-10-19 06:50:53,inbound_delivered,orders@texanplastics.example,cwhite@lonestarfreight.example,Pickup request #4460,https://texanplastics.example/doc/27197,Delivered
+EML-00208,2026-10-19 06:51:33,inbound_delivered,loads@prairiebrokerage.example,mwebb@lonestarfreight.example,Load tender #7828,,Delivered
+EML-00209,2026-10-19 07:00:30,url_click,dispatch@gulfcoastlogistics.example,cwhite@lonestarfreight.example,Rate confirmation,https://gulfcoastlogistics.example/doc/55134,Allowed
+EML-00210,2026-10-19 08:20:38,inbound_delivered,loads@prairiebrokerage.example,rjackson@lonestarfreight.example,Load tender #8483,,Delivered
+EML-00211,2026-10-19 08:54:44,inbound_delivered,loads@prairiebrokerage.example,mwebb@lonestarfreight.example,Load tender #3611,,Delivered
+EML-00212,2026-10-19 09:25:10,inbound_delivered,noreply@fuelnetwork.example,mwebb@lonestarfreight.example,Weekly fuel card summary #4402,,Delivered
+EML-00213,2026-10-19 09:30:39,inbound_delivered,support@freightcore.example,bhale@lonestarfreight.example,FreightCore release notes #6253,,Delivered
+EML-00214,2026-10-19 10:14:27,inbound_delivered,ap@hcmfoods.example,dreyes@lonestarfreight.example,Remittance advice #2654,,Delivered
+EML-00215,2026-10-19 11:01:30,inbound_delivered,orders@texanplastics.example,jortiz@lonestarfreight.example,Pickup request #7305,,Delivered
+EML-00216,2026-10-19 11:18:29,inbound_delivered,noreply@fuelnetwork.example,gcole@lonestarfreight.example,Weekly fuel card summary #1646,https://fuelnetwork.example/doc/32898,Delivered
+EML-00217,2026-10-19 11:24:53,inbound_delivered,scheduling@coldchaindc.example,sfoster@lonestarfreight.example,Appointment confirmation #2718,,Delivered
+EML-00218,2026-10-19 12:11:33,inbound_delivered,claims@redriverins.example,mlopez@lonestarfreight.example,Claim update #2556,,Delivered
+EML-00219,2026-10-19 12:31:06,inbound_delivered,support@freightcore.example,cwhite@lonestarfreight.example,FreightCore release notes #2458,https://freightcore.example/doc/98032,Delivered
+EML-00220,2026-10-19 12:31:25,inbound_delivered,service@bigrigparts.example,rjackson@lonestarfreight.example,Invoice #7203,https://bigrigparts.example/doc/39190,Delivered
+EML-00221,2026-10-19 12:48:25,url_click,service@bigrigparts.example,rjackson@lonestarfreight.example,Invoice,https://bigrigparts.example/doc/39190,Allowed
+EML-00222,2026-10-19 13:00:30,inbound_delivered,claims@redriverins.example,gcole@lonestarfreight.example,Claim update #5395,,Delivered
+EML-00223,2026-10-19 13:17:00,inbound_delivered,loads@prairiebrokerage.example,kbaker@lonestarfreight.example,Load tender #7557,https://prairiebrokerage.example/doc/62530,Delivered
+EML-00224,2026-10-19 13:25:20,inbound_delivered,support@freightcore.example,kpatel@lonestarfreight.example,FreightCore release notes #8772,,Delivered
+EML-00225,2026-10-19 13:31:18,inbound_delivered,noreply@fuelnetwork.example,jortiz@lonestarfreight.example,Weekly fuel card summary #3732,,Delivered
+EML-00226,2026-10-19 14:04:24,inbound_delivered,loads@prairiebrokerage.example,jortiz@lonestarfreight.example,Load tender #8178,,Delivered
+EML-00227,2026-10-19 15:17:39,inbound_delivered,ap@hcmfoods.example,jortiz@lonestarfreight.example,Remittance advice #8220,https://hcmfoods.example/doc/63907,Delivered
+EML-00228,2026-10-19 15:25:24,inbound_delivered,claims@redriverins.example,jdavis@lonestarfreight.example,Claim update #3701,,Delivered
+EML-00229,2026-10-19 15:29:41,inbound_delivered,safety@fleetsafetyco.example,sfoster@lonestarfreight.example,Driver training reminder #9383,,Delivered
+EML-00230,2026-10-19 15:35:39,url_click,ap@hcmfoods.example,jortiz@lonestarfreight.example,Remittance advice,https://hcmfoods.example/doc/63907,Allowed
+EML-00231,2026-10-19 15:41:11,inbound_delivered,safety@fleetsafetyco.example,tgarza@lonestarfreight.example,Driver training reminder #1612,https://fleetsafetyco.example/doc/95267,Delivered
+EML-00232,2026-10-19 15:56:59,inbound_delivered,claims@redriverins.example,lnguyen@lonestarfreight.example,Claim update #2560,,Delivered
+EML-00233,2026-10-19 15:58:17,inbound_delivered,support@freightcore.example,lnguyen@lonestarfreight.example,FreightCore release notes #3192,,Delivered
+EML-00234,2026-10-19 16:01:24,inbound_delivered,noreply@fuelnetwork.example,amiller@lonestarfreight.example,Weekly fuel card summary #7713,,Delivered
+EML-00235,2026-10-19 16:10:20,inbound_quarantined,winner@gift-rewards.example,gcole@lonestarfreight.example,You have a reward waiting,https://gift-rewards.example/login,Quarantined - phishing
+EML-00236,2026-10-19 16:14:04,inbound_delivered,noreply@fuelnetwork.example,mwebb@lonestarfreight.example,Weekly fuel card summary #1785,,Delivered
+EML-00237,2026-10-19 16:23:11,url_click,safety@fleetsafetyco.example,tgarza@lonestarfreight.example,Driver training reminder,https://fleetsafetyco.example/doc/95267,Allowed
+EML-00238,2026-10-19 16:39:51,inbound_delivered,ap@hcmfoods.example,mwebb@lonestarfreight.example,Remittance advice #9283,https://hcmfoods.example/doc/30568,Delivered
+EML-00239,2026-10-19 17:12:59,inbound_delivered,scheduling@coldchaindc.example,pmorales@lonestarfreight.example,Appointment confirmation #5885,https://coldchaindc.example/doc/15992,Delivered
+EML-00240,2026-10-19 17:37:43,inbound_delivered,ap@hcmfoods.example,ssimmons@lonestarfreight.example,Remittance advice #1472,,Delivered
+EML-00241,2026-10-19 17:44:41,inbound_delivered,scheduling@coldchaindc.example,kpatel@lonestarfreight.example,Appointment confirmation #9154,https://coldchaindc.example/doc/23928,Delivered
+EML-00242,2026-10-19 17:58:41,url_click,scheduling@coldchaindc.example,kpatel@lonestarfreight.example,Appointment confirmation,https://coldchaindc.example/doc/23928,Allowed
+EML-00243,2026-10-19 18:08:53,inbound_quarantined,billing@micros0ft-support.example,gcole@lonestarfreight.example,Your mailbox storage is full,https://micros0ft-support.example/login,Quarantined - phishing
